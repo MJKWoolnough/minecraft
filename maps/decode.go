@@ -1,4 +1,4 @@
-package maps // import "vimagination.zapto.org/minecraft/maps"
+package maps
 
 import (
 	"image"

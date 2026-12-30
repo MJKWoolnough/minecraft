@@ -1,4 +1,4 @@
-package nbt // import "vimagination.zapto.org/minecraft/nbt"
+package nbt
 
 import (
 	"io"
